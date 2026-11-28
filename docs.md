@@ -28,7 +28,8 @@ The scan runs only for a site administrator. No write scopes are requested.
 
 ## Support
 - Support portal (create a request): https://one-atlas-pdxc.atlassian.net/servicedesk/customer/portal/16
-- Best effort, no SLA. Email support is offered through the portal.
+- Email: mostafa.k.career@gmail.com, during normal business hours (Cairo time).
+- Response: within 24 hours for a request Atlassian identifies as critical, and within five business days for any other request. No other service level is offered. Same as section 5 of the Provider-Specific Terms.
 
 ## Legal
 - Privacy policy: https://github.com/Mostafa-Kamel-Elsoudy/policy-to-proof-legal/blob/main/privacy.md
