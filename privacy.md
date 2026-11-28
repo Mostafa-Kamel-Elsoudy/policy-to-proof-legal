@@ -1,6 +1,6 @@
 # Privacy Policy: Policy-to-Proof Scanner
 
-Version 1.0, November 27, 2026.
+Version 1.1, November 28, 2026.
 
 **Who we are.** Mostafa Ahmed Mohamed Kamel, an individual vendor on the Atlassian Marketplace (vendor ID 619261311), based in Egypt. Privacy and support contact: mostafa.k.career@gmail.com.
 
@@ -21,8 +21,10 @@ Version 1.0, November 27, 2026.
 
 **Retention and deletion.** The app retains nothing. The app code contains no logging statements, so the app writes no application log lines of its own. Atlassian's developer console shows Forge app logs for 30 days (https://developer.atlassian.com/platform/forge/view-app-logs/); Atlassian's platform may record its own invocation errors, and the vendor does not control platform-side records. Uninstalling the app removes it from your site.
 
-**Security.** Four read-only scopes (read:jira-work, read:user:jira, read:workflow:jira, read:status:jira); a project-administrator check on every scan; no known vulnerabilities in the shipped dependencies at release. Report vulnerabilities to mostafa.k.career@gmail.com.
+**Security.** Three read-only scopes (read:jira-work, read:workflow:jira, read:status:jira); a project-administrator check on every scan; no known vulnerabilities in the shipped dependencies at release. Report vulnerabilities to mostafa.k.career@gmail.com.
 
-**Your rights and requests.** The vendor holds no personal data about site users. Requests about data in Jira go to your site administrator or Atlassian. Requests to the vendor go to mostafa.k.career@gmail.com. Your organisation is the controller of its Jira data; the vendor does not process personal data on its own systems; Atlassian provides the processing platform.
+**Roles under data protection law (GDPR, to the extent it applies).** Your organisation is the controller of the personal data in its Jira. When the app reads that data during a scan, even transiently and without storing it, the vendor acts as a processor on your organisation's behalf, and Atlassian Forge acts as the vendor's sub-processor under the Forge Data Processing Addendum. For the vendor's own partner-account, billing and support-contact data (for example emails you send to support, and Marketplace transaction and contact details), the vendor is an independent controller. Processing terms for customers are in the Provider-Specific Terms (https://github.com/Mostafa-Kamel-Elsoudy/policy-to-proof-legal/blob/main/terms.md). Whether the California CCPA applies to the vendor is being assessed; where it applies, the vendor acts as a service provider or contractor and does not sell or share personal information.
+
+**Your rights and requests.** The app holds no personal data at rest. Requests about data in Jira go to your site administrator or Atlassian. Requests to the vendor go to mostafa.k.career@gmail.com.
 
 **Changes.** Changes are posted at this URL with a new version date. For material changes, we will notify Atlassian and show the new version on the Marketplace listing before it applies to new installs.
