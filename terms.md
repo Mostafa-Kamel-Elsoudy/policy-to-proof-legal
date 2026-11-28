@@ -1,6 +1,6 @@
 # Provider-Specific Terms: Policy-to-Proof Scanner
 
-Version 1.1, November 28, 2026. Reviewed and approved by counsel; applies only when selected as the Provider-Specific Terms on the Marketplace listing.
+Version 1.1, November 28, 2026. Applies only when selected as the Provider-Specific Terms on the Marketplace listing.
 
 When you obtain the app through the Atlassian Marketplace, the Atlassian Standard End User Agreement (https://www.atlassian.com/licensing/marketplace/end-user-agreement-v1) applies together with these Provider-Specific Terms. If they conflict, these Provider-Specific Terms apply first, as that agreement provides.
 
