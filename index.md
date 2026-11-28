@@ -2,3 +2,4 @@
 
 - [Privacy Policy](privacy)
 - [Provider-Specific Terms](terms)
+- [Documentation](docs)
